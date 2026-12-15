@@ -2,13 +2,13 @@
 
 Fill this in during Week 1. Commit it. Don't change owners later.
 
-**Section:** ____  **Squad ID:** ____  **Repo name:** `wad-____-campusbuzz`
+**Section:** C  **Squad ID:** t10  **Repo name:** `wad-t10-campusbuzz`
 
 | Feature | Owner (name, roll number) | Week 1 page |
 | --- | --- | --- |
 | F1 · Read |kahmya 25071A05E8 | `web/buzz.html` |
-| F2 · Write | | `web/write.html` |
-| F3 · Review | | `web/my-posts.html` |
+| F2 · Write |charan 25071A05K3 | `web/write.html` |
+| F3 · Review |Mohan 26075A0516 | `web/my-posts.html` |
 | Home page (`web/index.html`) | everyone, together | |
 
 The lead owns a feature too, and also creates the repo and keeps `docs/milestones.md` up to date. All CampusBuzz squads have three members. If your faculty ever approves a squad of 2, write the agreed split here.
