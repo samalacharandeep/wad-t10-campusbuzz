@@ -1,0 +1,37 @@
+[
+ {
+  "_id": "u1",
+  "name": "Rahul Varma",
+  "email": "rahul@campusbuzz.test",
+  "role": "WRITER",
+  "about": "Coding Club"
+ },
+ {
+  "_id": "u2",
+  "name": "Ananya Rao",
+  "email": "ananya@campusbuzz.test",
+  "role": "WRITER",
+  "about": "Placement Cell volunteer"
+ },
+ {
+  "_id": "u3",
+  "name": "Farhan Ali",
+  "email": "farhan@campusbuzz.test",
+  "role": "WRITER",
+  "about": "Photography Club"
+ },
+ {
+  "_id": "u4",
+  "name": "Divya Menon",
+  "email": "divya@campusbuzz.test",
+  "role": "WRITER",
+  "about": "Music Club"
+ },
+ {
+  "_id": "u5",
+  "name": "Buzz Editor",
+  "email": "editor@campusbuzz.test",
+  "role": "EDITOR",
+  "about": "Student editor"
+ }
+]

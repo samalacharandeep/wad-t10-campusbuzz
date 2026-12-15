@@ -1,0 +1,86 @@
+[
+ {
+  "_id": "c01",
+  "postId": "p08",
+  "userId": "u1",
+  "text": "Congratulations, Team NullPointer!",
+  "createdAt": "2026-12-01T09:00:00Z"
+ },
+ {
+  "_id": "c02",
+  "postId": "p08",
+  "userId": "u2",
+  "text": "What did you build?",
+  "createdAt": "2026-12-02T09:00:00Z"
+ },
+ {
+  "_id": "c03",
+  "postId": "p08",
+  "userId": "u4",
+  "text": "A bus-pass app. Demo at the next club meet.",
+  "createdAt": "2026-12-03T09:00:00Z"
+ },
+ {
+  "_id": "c04",
+  "postId": "p13",
+  "userId": "u3",
+  "text": "Week 2 of this plan really helped.",
+  "createdAt": "2026-12-04T09:00:00Z"
+ },
+ {
+  "_id": "c05",
+  "postId": "p13",
+  "userId": "u4",
+  "text": "Can you share the practice sheet?",
+  "createdAt": "2026-12-05T09:00:00Z"
+ },
+ {
+  "_id": "c06",
+  "postId": "p02",
+  "userId": "u1",
+  "text": "Same here: we forgot to sleep.",
+  "createdAt": "2026-12-06T09:00:00Z"
+ },
+ {
+  "_id": "c07",
+  "postId": "p14",
+  "userId": "u1",
+  "text": "One page only? Good to know.",
+  "createdAt": "2026-12-07T09:00:00Z"
+ },
+ {
+  "_id": "c08",
+  "postId": "p20",
+  "userId": "u2",
+  "text": "Block A chai deserves the top spot.",
+  "createdAt": "2026-12-08T09:00:00Z"
+ },
+ {
+  "_id": "c09",
+  "postId": "p20",
+  "userId": "u4",
+  "text": "Agreed!",
+  "createdAt": "2026-12-09T09:00:00Z"
+ },
+ {
+  "_id": "c10",
+  "postId": "p19",
+  "userId": "u3",
+  "text": "Finally.",
+  "createdAt": "2026-12-01T09:00:00Z"
+ },
+ {
+  "_id": "c11",
+  "postId": "p11",
+  "userId": "u1",
+  "text": "Can 1st years join?",
+  "createdAt": "2026-12-02T09:00:00Z"
+ },
+ {
+  "_id": "c12",
+  "postId": "p11",
+  "userId": "u2",
+  "text": "Yes, from January.",
+  "createdAt": "2026-12-03T09:00:00Z"
+ }
+]

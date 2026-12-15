@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBuzz | Home</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: whole squad, together. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusBuzz</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="buzz.html">Buzz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="write.html">Write</a></li>
+                    <li class="nav-item"><a class="nav-link" href="my-posts.html">My posts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <!-- Together, Week 1 · step 1: a welcome banner.
+             Heading "What's buzzing on campus", one line of text,
+             and two buttons: "Read the Buzz" (to buzz.html) and "Write a post" (to write.html). -->
+        <section class="p-4 mb-4 bg-white rounded-3">
+            <h1>What's buzzing on campus</h1>
+            <p>Posts by students, about tech, clubs, placements and campus life.</p>
+            <!-- TODO: the two buttons -->
+        </section>
+
+        <!-- Together, Week 1 · step 2: "Browse by category" with four tiles:
+             Tech, Clubs, Placements, Campus life. Each tile shows its icon from images/
+             (tech.svg, clubs.svg, placements.svg, campus-life.svg) with alt text.
+             Tip: a Bootstrap row with col-6 col-md-3 for each tile (2 per row on a phone, 4 on a laptop). -->
+        <h2>Browse by category</h2>
+        <!-- TODO: four category tiles -->
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusBuzz · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js and your own script file here. -->
+</body>
+</html>

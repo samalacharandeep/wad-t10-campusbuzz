@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBuzz | Write a post</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F2 · Write. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusBuzz</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="buzz.html">Buzz</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="write.html">Write</a></li>
+                    <li class="nav-item"><a class="nav-link" href="my-posts.html">My posts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>Write a post</h1>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <!-- F2 · step 1: a form with labels:
+                     Title * (placeholder "5 to 80 characters"), Category * (a dropdown: Choose a category,
+                     Tech, Clubs, Placements, Campus life), Tags (placeholder "up to 3, e.g. hackathon, events")
+                     and a large Body * box (a <textarea>).
+                     Keep these ids (Week 2 needs them): title, category, tags, body. -->
+                <form id="postForm">
+                    <!-- TODO -->
+
+                    <!-- F2 · step 2: the line under the body. Keep the id. -->
+                    <p id="wordCount">0 words · 1 min read</p>
+
+                    <!-- F2 · step 3: two buttons, type="button": "Save draft" and "Submit for review".
+                         Give them ids: saveDraft and submitPost. They do nothing yet. -->
+                    <!-- TODO -->
+                </form>
+            </div>
+
+            <div class="col-lg-4">
+                <!-- F2 · the "Before you submit" box from the sketch:
+                     Save draft needs only a title. Submit also needs: one of the four categories,
+                     up to 3 tags, at least 100 words. -->
+                <div class="card p-3">
+                    <h2 class="h5">Before you submit</h2>
+                    <!-- TODO -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusBuzz · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js and your own script file here. -->
+</body>
+</html>

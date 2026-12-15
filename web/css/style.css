@@ -1,0 +1,21 @@
+/* Shared CampusBuzz colours. Add your own CSS as you learn. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffbef;
+    color: #24243a;
+}
+
+.navbar-brand {
+    color: #ffd15c;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: #805500;
+}
+
+footer {
+    border-top: 1px solid #e6ddc5;
+}
+
+/* Add your Flexbox, Grid and responsive media queries here. */

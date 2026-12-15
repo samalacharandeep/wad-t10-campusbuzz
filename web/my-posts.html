@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBuzz | My posts</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F3 · Review. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusBuzz</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="buzz.html">Buzz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="write.html">Write</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="my-posts.html">My posts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>My posts</h1>
+
+        <!-- F3 · step 1: four filter buttons: All, Draft, In review, Published. -->
+        <div class="mb-3">
+            <!-- TODO -->
+        </div>
+
+        <!-- F3 · steps 2 and 3: Rahul's 5 posts as cards (Flexbox), newest first, each with a coloured badge
+             (Draft grey, In review amber, Published green):
+             Code Sprint 2026: a 24-hour hackathon this Saturday · Clubs · 8 Dec · 450 words · In review
+             My first React app: three mistakes I made · Tech · 3 Dec · 350 words · Draft (with "View note")
+             Library now open till midnight during exams · Campus life · 13 Nov · 103 words · Published
+             Git in 10 minutes: the six commands I use daily · Tech · 12 Nov · 212 words · Published
+             Cracking the aptitude round: a 4-week plan · Placements · 11 Nov · 285 words · Published
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+        <div id="postList">
+            <!-- TODO: 5 post cards -->
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusBuzz · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js, js/helpers.js and your own script file here. -->
+</body>
+</html>

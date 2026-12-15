@@ -1,0 +1,46 @@
+/* CampusBuzz colours (same as web/css/style.css). */
+body {
+  background-color: #fffbef;
+  color: #24243a;
+}
+
+.navbar-brand {
+  color: #ffd15c !important;
+  font-weight: bold;
+}
+
+h1, h2 {
+  color: #805500;
+}
+
+.btn-cb {
+  background-color: #e0a100;
+  border-color: #e0a100;
+  color: #24243a;
+}
+
+.btn-cb:hover {
+  background-color: #805500;
+  color: #fff;
+}
+
+.category {
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #805500;
+}
+
+.tag {
+  color: #0f7a5a;
+  margin-right: 0.4rem;
+}
+
+.meta {
+  color: #6b6b7b;
+  font-size: 0.9rem;
+}
+
+.post-body {
+  white-space: pre-line; /* keeps the empty lines between paragraphs, as plain text */
+}
