@@ -6,7 +6,7 @@ Fill this in during Week 1. Commit it. Don't change owners later.
 
 | Feature | Owner (name, roll number) | Week 1 page |
 | --- | --- | --- |
-| F1 · Read | | `web/buzz.html` |
+| F1 · Read |kahmya,25071A05E8 | `web/buzz.html` |
 | F2 · Write | | `web/write.html` |
 | F3 · Review | | `web/my-posts.html` |
 | Home page (`web/index.html`) | everyone, together | |
